@@ -1,4 +1,3 @@
-### Recommended environment
 - VSCode
 	- ESLint extension
 	- Indentation: Tabs (4 spaces)
